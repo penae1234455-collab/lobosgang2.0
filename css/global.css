@@ -1,0 +1,60 @@
+/* ESTILOS GLOBALES */
+:root {
+    --morado-principal: #6B6B6B; /* ahora grisáceo (paleta lobo) */
+    --morado-hover: #4F4F4F;    /* gris más oscuro para hover */
+
+    --texto-oscuro: #0F172A;
+    --texto-secundario: #64748B;
+
+    --fondo: #F1F5F9;
+    --fondo-blanco: #FFFFFF;
+    --fondo-tarjeta: #FFFFFF; /* Usado en formularios y tarjetas */
+    
+    --borde: #E2E8F0;
+
+    --verde-exito: #10B981;
+    --rojo-error: #EF4444;
+}
+
+/* Estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Utilidades */
+.texto-centro { 
+    text-align: center; 
+    color: var(--texto-oscuro); /* color por defecto para fondos claros */
+}
+
+/* Cuando .texto-centro se usa dentro de secciones oscuras, asegurar contraste */
+.caracteristicas .texto-centro {
+    color: var(--fondo-blanco);
+}
+
+.mt-20 {
+    margin-top: 20px; 
+}
+
+.mb-20 {
+    margin-bottom: 20px; 
+}
+
+.oculto {
+    display: none; 
+}
